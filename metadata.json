@@ -1,0 +1,1 @@
+{"name":"Meridian Compass","description":"Precision horological compass PWA for Samsung Galaxy with 3D quaternion AR camera sighting, offline WMM2025 True North, integrated spirit level, and Screen Wake Lock.","requestFramePermissions":["camera","geolocation"],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}

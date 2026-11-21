@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Meridian Compass</title>
+    <meta
+      name="description"
+      content="Precision horological compass PWA for Samsung Galaxy with 3D quaternion AR camera sighting, offline WMM2025 True North, integrated spirit level, and Screen Wake Lock."
+    />
+    <meta property="og:title" content="Meridian Compass" />
+    <meta
+      property="og:description"
+      content="Precision horological compass PWA for Samsung Galaxy with 3D quaternion AR camera sighting, offline WMM2025 True North, integrated spirit level, and Screen Wake Lock."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#07080A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Meridian" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('meridian_compass_prefs_v1');
+          var theme = raw ? JSON.parse(raw).theme : 'system';
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = theme === 'dark' || (theme !== 'light' && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#07080A' : '#F5F6F8');
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F5F6F8] text-[#111318] dark:bg-[#07080A] dark:text-[#F4F6FA] antialiased selection:bg-[#0A59F7]/20">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
