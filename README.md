@@ -23,6 +23,7 @@
 ---
 
 ## Overview
+<img width="572" height="772" alt="165353" src="https://github.com/user-attachments/assets/f8fc67c3-721e-4350-bbd8-f7830ee0d5ad" />
 
 **Meridian Compass** brings the minimalist precision horology of Huawei's renowned Compass (EMUI / HarmonyOS) directly to Samsung Galaxy smartphones without relying on proprietary Huawei framework binaries (`com.huawei.compass`). 
 
