@@ -1,0 +1,5 @@
+package com.meridian.compass;
+
+import com.getcapacitor.BridgeActivity;
+
+public class MainActivity extends BridgeActivity {}
